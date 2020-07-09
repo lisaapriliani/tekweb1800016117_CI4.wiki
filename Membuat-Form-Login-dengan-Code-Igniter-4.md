@@ -3,11 +3,13 @@
 
 
 **Pengenalan code igniter **
+
    Codeigniter merupakan framework PHP untuk membangun aplikasi berbasis web.
 
    Codeigniter sendiri memberikan 3 pilihan. yaitu: Codeigniter 2, Codeigniter 3, dan Codeigniter 4.
 
 **Installasi Code Igniter 4**
+
 a. Code Igniter dapat diunduh di web resmi code igniter https://codeigniter.com/download atau dapat diunduh di 
    https://codeigniter.com/user_guide/installation/index.html
 
