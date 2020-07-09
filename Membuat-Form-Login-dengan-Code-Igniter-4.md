@@ -32,16 +32,65 @@ c. Untuk mengecek hasil installasi menggunakan browser dan buka alamat http://lo
 
    ![database](https://user-images.githubusercontent.com/62320758/87058276-14b85700-c232-11ea-9a70-b7882014357a.PNG)
 
-3. Buka Folder Models, lalu klik kanan -> New File
+3. Buka Folder Models, lalu klik kanan -> New File. Buat model user dalam folder Models dan beri nama M_user
 
-   ![1 buat file personal   php](https://user-images.githubusercontent.com/62320758/87058652-885a6400-c232-11ea-99c0-1b345dc90b71.PNG)
+  ![m_user](https://user-images.githubusercontent.com/62320758/87058997-f7d05380-c232-11ea-8e39-1fe0b1dde85e.PNG)
 
-4. Buat model user dalam folder Models dan beri nama
+4. Copy template dari folder Controller -> Home.php lalu paste di file M_user. Lalu lengkapi kodenya seperti berikut
 
-   
-
-5. Lalu buat new file user_form.php dalam folder Views dan buat fungsinya seperti berikut, 
+   ![muser](https://user-images.githubusercontent.com/62320758/87060967-57c7f980-c235-11ea-8c47-3b01aa329835.PNG)
   
+5. Lalu buat new file user_form.php dalam folder Views. user_form berisi kode html yang menampilkan form ketika user akan melakukan login. Untuk form 
+   saya menggunakan bootstrap, copy kode dan paste di user_form dan buat fungsinya seperti berikut
+
+   ![copas form nya](https://user-images.githubusercontent.com/62320758/87061583-20a61800-c236-11ea-95c6-f75a8f62464b.PNG)
+
+6. Tambahkan method POST pada user_formnya
+
+   ![formssssss](https://user-images.githubusercontent.com/62320758/87061743-59de8800-c236-11ea-9861-89ad64847055.PNG)
+
+7. Buat Controller Login.php
+
+   ![loginnnnn](https://user-images.githubusercontent.com/62320758/87062011-b17cf380-c236-11ea-9467-65e37252945e.PNG)
+
+8. Buat tampilan setelah login berhasil, buat file user_dashboard.php dalam folder view.
+
+   ![dashboard](https://user-images.githubusercontent.com/62320758/87062223-f9037f80-c236-11ea-88db-ceb9d0073afe.PNG)
+
+9. Lalu buat Controller User.php 
+
+   ![userrrrrrrrrrrr](https://user-images.githubusercontent.com/62320758/87062339-23553d00-c237-11ea-913e-60b5e9ad3730.PNG)
+
+10. Untuk logout kita tambahkan function dalam Login.php
+
+    ![logou](https://user-images.githubusercontent.com/62320758/87062538-5d264380-c237-11ea-800d-f64745f485c0.PNG)
+
+11. Tambahkan fungsi logout pada button logout
+
+    ![logouttt](https://user-images.githubusercontent.com/62320758/87062886-d3c34100-c237-11ea-9247-39fdcb8938b5.PNG)
+
+12. Jalankan pada browser dengan alamat http:/localhost:8080/Login
+
+    ![loginnnnnnnnnz](https://user-images.githubusercontent.com/62320758/87063117-200e8100-c238-11ea-967d-582532db6ac7.PNG)
+
+13. Isi form sesuai dengan database
+
+    ![emmmmmmmmmmmmmm](https://user-images.githubusercontent.com/62320758/87063267-56e49700-c238-11ea-9cf9-76bbd75b1a00.PNG)
+
+14. Lalu akan diarahkan ke halaman dashboard. Ketika button logout di klik akan kembali ke halaman login.
+
+    ![dashboarrrrrrrrrrd](https://user-images.githubusercontent.com/62320758/87063430-8f847080-c238-11ea-9759-e9104b7117d6.PNG)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
