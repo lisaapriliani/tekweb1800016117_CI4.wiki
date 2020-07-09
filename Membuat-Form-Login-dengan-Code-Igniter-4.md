@@ -1,0 +1,47 @@
+![ci4](https://user-images.githubusercontent.com/62320758/87054965-f05a7b80-c22d-11ea-9a6e-9a413d701574.png)
+
+
+
+**Pengenalan code igniter **
+   Codeigniter merupakan framework PHP untuk membangun aplikasi berbasis web.
+
+   Codeigniter sendiri memberikan 3 pilihan. yaitu: Codeigniter 2, Codeigniter 3, dan Codeigniter 4.
+
+**Installasi Code Igniter 4**
+a. Code Igniter dapat diunduh di web resmi code igniter https://codeigniter.com/download atau dapat diunduh di 
+   https://codeigniter.com/user_guide/installation/index.html
+
+b. Ekstrak hasil download, letakan file di xampp htdocs.
+   ![CI](https://user-images.githubusercontent.com/62320758/87056542-fcdfd380-c22f-11ea-9916-ddf6e8c13e08.PNG)
+
+c. Untuk mengecek hasil installasi menggunakan browser dan buka alamat http://localhost:8080
+
+   ![localhost](https://user-images.githubusercontent.com/62320758/87056826-5a742000-c230-11ea-8d16-7c0d57f39383.PNG)
+
+   ![welcome to codeigniter 4](https://user-images.githubusercontent.com/62320758/87057250-d53d3b00-c230-11ea-85df-3ce06f11cf7e.PNG)
+
+**### Langkah-langkah membuat form login**
+1. Buat tabel database nya terlebih dahulu dengan menggunakan php myadmin atau sqlyog. Pada browser ketikan alamat http://localhost/phpmyadmin/.	 
+   Isi datanya untuk dijadikan sampel pengguna 
+
+   ![make a database](https://user-images.githubusercontent.com/62320758/87057564-3bc25900-c231-11ea-8653-39392d839b39.PNG)
+
+2. Buka folder Code Igniter  di code editor, kali ini saya menggunakan Visual Code. Buka folder Config buka file Database.php lalu hubungkan dengan 
+   database yang telah kita buat di phpMyAdmin. Setting hostname, user, dan nama databasenya nya seperti berikut. Nama database menyesuaikan nama 
+   database yang akan kita hubungkan.
+
+   ![database](https://user-images.githubusercontent.com/62320758/87058276-14b85700-c232-11ea-9a70-b7882014357a.PNG)
+
+3. Buka Folder Models, lalu klik kanan -> New File
+
+   ![1 buat file personal   php](https://user-images.githubusercontent.com/62320758/87058652-885a6400-c232-11ea-99c0-1b345dc90b71.PNG)
+
+4. Buat model user dalam folder Models dan beri nama
+
+   
+
+5. Lalu buat new file user_form.php dalam folder Views dan buat fungsinya seperti berikut, 
+  
+
+
+
