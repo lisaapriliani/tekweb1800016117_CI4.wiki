@@ -1,14 +1,13 @@
 ![ci4](https://user-images.githubusercontent.com/62320758/87054965-f05a7b80-c22d-11ea-9a6e-9a413d701574.png)
 
 
-
-**Pengenalan code igniter **
+## **Pengenalan code igniter**
 
    Codeigniter merupakan framework PHP untuk membangun aplikasi berbasis web.
 
    Codeigniter sendiri memberikan 3 pilihan. yaitu: Codeigniter 2, Codeigniter 3, dan Codeigniter 4.
 
-**Installasi Code Igniter 4**
+## **Installasi Code Igniter 4**
 
 a. Code Igniter dapat diunduh di web resmi code igniter https://codeigniter.com/download atau dapat diunduh di 
    https://codeigniter.com/user_guide/installation/index.html
@@ -36,7 +35,7 @@ c. Untuk mengecek hasil installasi menggunakan browser dan buka alamat http://lo
 
 3. Buka Folder Models, lalu klik kanan -> New File. Buat model user dalam folder Models dan beri nama M_user
 
-  ![m_user](https://user-images.githubusercontent.com/62320758/87058997-f7d05380-c232-11ea-8e39-1fe0b1dde85e.PNG)
+   ![m_user](https://user-images.githubusercontent.com/62320758/87058997-f7d05380-c232-11ea-8e39-1fe0b1dde85e.PNG)
 
 4. Copy template dari folder Controller -> Home.php lalu paste di file M_user. Lalu lengkapi kodenya seperti berikut
 
@@ -87,20 +86,20 @@ c. Untuk mengecek hasil installasi menggunakan browser dan buka alamat http://lo
 
     ![session](https://user-images.githubusercontent.com/62320758/87154895-383bda00-c2e4-11ea-9e92-e96804308995.PNG)
 
-15. Pada Controller Login.php tambahkan kode sebagai berikut
+16. Pada Controller Login.php tambahkan kode sebagai berikut
 
     ![salah](https://user-images.githubusercontent.com/62320758/87155304-f1021900-c2e4-11ea-8876-c0f80ffcaf59.PNG)
 
 
-16. Ketika login berhasil lalu akan diarahkan ke halaman dashboard. Ketika button logout di klik akan kembali ke halaman login.
+17. Ketika login berhasil lalu akan diarahkan ke halaman dashboard. Ketika button logout di klik akan kembali ke halaman login.
 
     ![hello s](https://user-images.githubusercontent.com/62320758/87155056-7c2edf00-c2e4-11ea-880b-eefc85743b93.PNG)
 
-17. Untuk membuat judul halaman dashboard menyesuaikan dengan username pengguna tambahkan session pada user_dashboard
+18. Untuk membuat judul halaman dashboard menyesuaikan dengan username pengguna tambahkan session pada user_dashboard
 
     ![dashboaaaaaaaaaaaaaaaaaaaaaaaaaaard](https://user-images.githubusercontent.com/62320758/87155594-65d55300-c2e5-11ea-89b1-5d5d54b83944.PNG)
 
-18. Ketika login halaman akan otomatis menyesuaikan username yang login.
+19. Ketika login halaman akan otomatis menyesuaikan username yang login.
 
 
 
