@@ -79,9 +79,31 @@ c. Untuk mengecek hasil installasi menggunakan browser dan buka alamat http://lo
 
     ![emmmmmmmmmmmmmm](https://user-images.githubusercontent.com/62320758/87063267-56e49700-c238-11ea-9cf9-76bbd75b1a00.PNG)
 
-14. Lalu akan diarahkan ke halaman dashboard. Ketika button logout di klik akan kembali ke halaman login.
+14. Lalu kita akan membuat warning / alert ketika username / password salah.
 
-    ![dashboarrrrrrrrrrd](https://user-images.githubusercontent.com/62320758/87063430-8f847080-c238-11ea-9759-e9104b7117d6.PNG)
+    ![warning](https://user-images.githubusercontent.com/62320758/87154569-ac29b280-c2e3-11ea-8c8a-bd44b47ab24e.PNG)
+
+15. Pada user_form.php tambahkan session seperti berikut di akhir form
+
+    ![session](https://user-images.githubusercontent.com/62320758/87154895-383bda00-c2e4-11ea-9e92-e96804308995.PNG)
+
+15. Pada Controller Login.php tambahkan kode sebagai berikut
+
+    ![salah](https://user-images.githubusercontent.com/62320758/87155304-f1021900-c2e4-11ea-8876-c0f80ffcaf59.PNG)
+
+
+16. Ketika login berhasil lalu akan diarahkan ke halaman dashboard. Ketika button logout di klik akan kembali ke halaman login.
+
+    ![hello s](https://user-images.githubusercontent.com/62320758/87155056-7c2edf00-c2e4-11ea-880b-eefc85743b93.PNG)
+
+17. Untuk membuat judul halaman dashboard menyesuaikan dengan username pengguna tambahkan session pada user_dashboard
+
+    ![dashboaaaaaaaaaaaaaaaaaaaaaaaaaaard](https://user-images.githubusercontent.com/62320758/87155594-65d55300-c2e5-11ea-89b1-5d5d54b83944.PNG)
+
+18. Ketika login halaman akan otomatis menyesuaikan username yang login.
+
+
+
 
 
 
